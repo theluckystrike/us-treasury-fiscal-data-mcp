@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/us-treasury-fiscal-data-mcp",
   "title": "U.S. Treasury Fiscal Data MCP",
   "description": "Live U.S. Treasury national debt, interest rates, FX rates, federal budget, and Treasury auctions.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/us-treasury-fiscal-data-mcp",
     "source": "github"
