@@ -1,0 +1,56 @@
+{
+  "name": "us-treasury-fiscal-data-mcp",
+  "version": "1.0.0",
+  "description": "Live U.S. Treasury Fiscal Data API over MCP for daily national debt, average interest rates, official exchange rates, monthly federal revenue and outlays, and Treasury securities auctions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/us-treasury-fiscal-data-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/us-treasury-fiscal-data-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/us-treasury-fiscal-data-mcp/",
+  "bin": {
+    "us-treasury-fiscal-data-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "us-treasury",
+    "fiscal-data",
+    "national-debt",
+    "interest-rates",
+    "exchange-rates",
+    "treasury-auctions",
+    "macroeconomics",
+    "fintech",
+    "cloudflare-workers"
+  ]
+}
